@@ -68,7 +68,7 @@ Database validation using SQL queries, including data verification and testing s
 
 ---
 
-⭐ Building my skills one project at a time## Hi there 👋
+⭐ Building my skills one project at a time
 
 <!--
 **akshaya-gitt/akshaya-gitt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
